@@ -1,13 +1,3 @@
-## Descripción
-
-Esta práctica se ha realizado bajo el contexto de la asignatura Tipología y ciclo de vida de los datos, perteneciente al Máster en Ciencia de Datos de la Universitat Oberta de Catalunya. Se utilizan técnicas de webscrapping para extraer un dataset de terremotos que ocurren en los países de centro américa y sur américa. La página web de donde se obtiene la información es https://www.volcanodiscovery.com/es/earthquakes/
-
-## Miembros del equipo
-
-La actividad ha sido realizada por **Erick Franz García Miranda** y **Rafael Eduardo García Agramonte.**
-
-## Ficheros del proyecto
-
 ### codigo
 
 Contiene el fichero **Webscraping Terremotos.py** con el código que realiza el proceso de webscrapping.
