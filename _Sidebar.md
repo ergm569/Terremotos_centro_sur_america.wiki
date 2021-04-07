@@ -1,9 +1,9 @@
-** Wiki **
+**Wiki**
 
-*[Home] (https://github.com/ergm569/Terremotos_centro_sur_america/wiki)
+* [Home](https://github.com/ergm569/Terremotos_centro_sur_america/wiki)
 
-** Contenido **
+**Contenido**
 
-*[Descripción] (https://github.com/ergm569/Terremotos_centro_sur_america/wiki/Descripci%C3%B3n)
-*[Miembros del equipo] (https://github.com/ergm569/Terremotos_centro_sur_america/wiki/Miembros-del-equipo)
-*[Ficheros] (https://github.com/ergm569/Terremotos_centro_sur_america/wiki/Ficheros)
+* [Descripción](https://github.com/ergm569/Terremotos_centro_sur_america/wiki/Descripci%C3%B3n)
+* [Miembros del equipo](https://github.com/ergm569/Terremotos_centro_sur_america/wiki/Miembros-del-equipo)
+* [Ficheros](https://github.com/ergm569/Terremotos_centro_sur_america/wiki/Ficheros)
